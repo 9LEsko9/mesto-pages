@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta
       name="viewport"
-      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+      content="width=device-width, initial-scale=1.0"
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-CkTnecRc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B29ws_Ax.css">
+    <script type="module" crossorigin src="./assets/index-BaA0gnxQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0LBACyy.css">
   </head>
   <body class="page">
     <div class="page__content">
@@ -40,7 +40,7 @@
         <p class="footer__copyright">© 2025 Mesto Russia</p>
       </footer>
 
-      <div class="popup popup_type_edit">
+      <div class="popup popup_type_edit" role="dialog" aria-modal="true" aria-label="Редактировать профиль" inert>
         <div class="popup__content">
           <button type="button" aria-label="Закрыть" class="popup__close"></button>
           <h3 class="popup__title">Редактировать профиль</h3>
@@ -85,7 +85,7 @@
         </div>
       </div>
 
-      <div class="popup popup_type_new-card">
+      <div class="popup popup_type_new-card" role="dialog" aria-modal="true" aria-label="Новое место" inert>
         <div class="popup__content">
           <button type="button" aria-label="Закрыть" class="popup__close"></button>
           <h3 class="popup__title">Новое место</h3>
@@ -128,7 +128,7 @@
         </div>
       </div>
 
-      <div class="popup popup_type_image">
+      <div class="popup popup_type_image" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" inert>
         <div class="popup__content popup__content_content_image">
           <button type="button" aria-label="Закрыть" class="popup__close"></button>
           <img src="" alt="" class="popup__image" />
@@ -136,7 +136,7 @@
         </div>
       </div>
 
-      <div class="popup popup_type_edit-avatar">
+      <div class="popup popup_type_edit-avatar" role="dialog" aria-modal="true" aria-label="Обновить аватар" inert>
         <div class="popup__content">
           <button type="button" aria-label="Закрыть" class="popup__close"></button>
           <h3 class="popup__title">Обновить аватар</h3>
@@ -168,7 +168,9 @@
 
     <template id="card-template">
       <li class="places__item card">
-        <img class="card__image" src="" alt="" />
+        <button class="card__preview" type="button">
+          <img class="card__image" src="" alt="" />
+        </button>
         <div class="card__control">
           <button type="button" aria-label="Удалить" class="card__control-button card__control-button_type_delete"></button>
         </div>
